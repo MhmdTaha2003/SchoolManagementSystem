@@ -37,7 +37,8 @@ SchoolManagementSystem/
 
 The database schema is EF Core Code First. Everything database-related lives in
 `src/SchoolManagement.Infrastructure/Data` (`Context/`, `Configurations/`, `Repositories/`,
-`Migrations/`, `Seed/`); there is no root `Database/` folder. Migrations go in
+`Migrations/`, `Seed/`). The root `Database/Scripts/` folder is only for hand-written SQL
+scripts and generated idempotent migration scripts. Migrations go in
 `src/SchoolManagement.Infrastructure/Data/Migrations` and are generated later with:
 
 ```bash

@@ -46,7 +46,8 @@ Implements the Application interfaces. Owns `ApplicationDbContext` (`Data/Contex
 configurations (`Data/Configurations`), repository implementations (`Data/Repositories`), EF Core
 Code First migrations (`Data/Migrations`, none yet), data seeding (`Data/Seed`, none yet),
 ASP.NET Core Identity integration (future) and adapters for external services (file storage, email,
-etc.). All database-specific details stay here; there is no root `Database` folder.
+etc.). All database-specific code stays here. The root `Database/Scripts/` folder holds only
+hand-written SQL scripts and generated idempotent migration scripts, never application code.
 
 ### API
 The presentation layer. Controllers accept HTTP requests, call an Application service, and return
