@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Domain: no project references and no NuGet packages, by design. -->
+  <PropertyGroup>
+    <RootNamespace>SchoolManagement.Domain</RootNamespace>
+  </PropertyGroup>
+</Project>

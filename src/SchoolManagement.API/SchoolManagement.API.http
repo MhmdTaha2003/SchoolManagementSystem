@@ -1,0 +1,3 @@
+@SchoolManagement.API_HostAddress = http://localhost:5202
+
+GET {{SchoolManagement.API_HostAddress}}/health
