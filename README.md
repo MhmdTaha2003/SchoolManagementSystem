@@ -3,9 +3,9 @@
 Backend foundation for a School Management System for a single school (Grades 1–10, multiple
 sections per grade, two semesters per academic year, one SQL Server database).
 
-This repository currently contains **only the architectural foundation**. No business modules,
-entities, migrations or endpoints have been implemented yet. See
-[docs/Project-Status/status.md](docs/Project-Status/status.md).
+This repository contains the architectural foundation and the **Domain layer v1.0**
+([docs/domain-design.md](docs/domain-design.md)). Application, Infrastructure (EF mappings, migrations) and API
+features have not been implemented yet. See [docs/Project-Status/status.md](docs/Project-Status/status.md).
 
 ## Technology
 

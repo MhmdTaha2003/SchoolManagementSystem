@@ -28,6 +28,14 @@ _Last updated: 2026-11-29_
 
 ## Change log
 
+### 2026-12-02 – Domain layer v1.0
+- Implemented all domain modules (Academic, Students, Teachers, Attendance, Assessment, Assignments, Learning, Files,
+  Scheduling, Communication, Notifications, Website) as feature folders; replaced the flat `Entities/`/`Enums/` placeholders.
+- Added `BaseAuditableEntity`, `DomainException`, internal `Guard`, shared `PublicationStatus` and `UserRole`.
+- 95 Domain unit tests added. Details, rule placement and open items: [domain-design.md](../domain-design.md).
+- User ids are `Guid` (matches the Identity decision below); `System.DayOfWeek` is used for timetable days.
+- Added `AGENTS.md` with Domain conventions.
+
 ### 2026-11-29 – Database folder refactor
 - Database organisation moved into `src/SchoolManagement.Infrastructure/Data`.
 - `ApplicationDbContext` moved to `Data/Context/ApplicationDbContext.cs`, namespace

@@ -17,10 +17,11 @@ Empty folders contain a `.gitkeep` file so they are kept in source control.
 
 | Folder | Purpose |
 |--------|---------|
-| `Common/` | Shared domain abstractions. Contains `BaseEntity` (Guid `Id`). |
-| `Entities/` | Domain entities (Student, Teacher, Section, …) — added per module. |
-| `Enums/` | Domain enumerations (e.g. semester, attendance status) — added per module. |
-| `ValueObjects/` | Immutable, value-compared types (e.g. a person name, an email address). |
+| `Common/` | Shared abstractions: `BaseEntity`, `BaseAuditableEntity`, `DomainException`, internal `Guard`, shared enums (`PublicationStatus`, `UserRole`). |
+| `<Feature>/Entities`, `<Feature>/Enums` | Domain v1.0, organised by feature: `Academic`, `Students`, `Teachers`, `Attendance`, `Assessment`, `Assignments`, `Learning`, `Files`, `Scheduling`, `Communication`, `Notifications`, `Website`. See [domain-design.md](../domain-design.md). |
+| `ValueObjects/` | Immutable, value-compared types (none needed so far). |
+
+The earlier flat `Entities/` and `Enums/` placeholder folders were replaced by the per-feature layout.
 
 `DomainEvents/` was **not** created: no current requirement needs in-process domain events, and
 adding the folder would suggest a pattern that is not in use. It can be added when a module needs it
